@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Generator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+    <div id="toast">✅ Password Copied!</div>
+
+    <div class="wrapper">
+        <div class="heading">
+            <img src="./image/icon.jpg" alt="" class="logo">
+            <h1 class="heading-content">Password Generator</h1>
+            <button id="dark-toggle" onclick="toggleDark()">🌙</button>
+        </div>
+
+        <div class="box">
+            <h3 class="sub-heading">Password Generator</h3>
+
+            <div class="sub-box">
+                <input type="text" class="password" placeholder="Click Generate..." readonly>
+                <button onclick="copyPassword()"><i class="fa fa-copy"></i> Copy</button>
+            </div>
+
+            <div class="strength-bar">
+                <div id="strength-fill"></div>
+            </div>
+            <div id="strength-text"></div>
+
+            <div class="option">
+                <label>
+                    Password Length: <span id="len-display">12</span>
+                    <input type="range" class="length" min="8" max="40" value="12"
+                        oninput="document.getElementById('len-display').textContent=this.value">
+                </label>
+                <label><input type="checkbox" id="uppercase" checked> Uppercase (A–Z)</label>
+                <label><input type="checkbox" id="lowercase" checked> Lowercase (a–z)</label>
+                <label><input type="checkbox" id="special"   checked> Special Characters</label>
+                <label><input type="checkbox" id="numbers"   checked> Numbers (0–9)</label>
+            </div>
+
+            <button class="btn" onclick="generatePassword()">⚡ Generate Password</button>
+        </div>
+
+        <footer>
+            <div class="lastt">
+                <a href="https://github.com/Sumit1sah" target="_blank"><i class="fa fa-github" style="font-size:35px"></i></a>
+                <a href="https://www.linkedin.com/in/sumit1sah/" target="_blank"><i class="fa fa-linkedin" style="font-size:35px"></i></a>
+            </div>
+            <div class="fadded">Sumit Sah</div>
+        </footer>
+    </div>
+
+    <script src="style.js"></script>
+</body>
+</html>
